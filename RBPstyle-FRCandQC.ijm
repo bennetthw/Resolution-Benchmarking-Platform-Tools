@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //Automatic FRC and QC macro for Fiji/ImageJ in the style of the Resolution Benchmarking Platform. Article in preparation December 2026. 
 //If you find this macro useful, please acknowledge Henrietta W. Bennett, ORCID: 0009-0008-8215-2548
 
