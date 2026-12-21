@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Fiji/ImageJ macro performs FRC measurements for specific sub-regions of an image by doing the following:
 //Saves all ROIs in the ROI manager as a zip file,
 //Uses these ROIs to crop and measure the resolution by 2-FRC, PTBIOP must be added as an ImageJ update site.
