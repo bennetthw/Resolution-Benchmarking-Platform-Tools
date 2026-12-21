@@ -1,18 +1,18 @@
-RESOLUTION BENCHMARKING PLATFORM TOOLS
+# RESOLUTION BENCHMARKING PLATFORM TOOLS
 
 This repository contains Fiji/ImageJ macros that can be used to reproduce measurements and image processing steps as performed in "A Resolution Benchmarking Platform for confocal and STED microscopy" Article in preparation December 2026. 
 
 If you find the contents useful, please acknowledge Henrietta W. Bennett, ORCID: 0009-0008-8215-2548 of the Advanced Optical Microscopy Facility (AOMF) RRID:SCR_027535 (UHN, Toronto).
 
 
-REQUIREMENTS
+# REQUIREMENTS
 
 All macros should be run in Fiji/ImageJ
 Some macros require that PTBIOP be added as an update site in order to use the PTBIOP FRC plugin: 
 Help --> Update... --> Manage Sites --> search for PTBIOP, select --> Apply Changes --> Restart ImageJ
 
 
-CONTENTS
+# CONTENTS
 
 CropandMeasureFRC.ijm – Works with single images, requires ROIs – Measures resolution by FRC in multiple parts of an image.
 
@@ -38,7 +38,7 @@ SubsampleAddToROI.ijm – Works with a single image – creates ROI that subsamp
 
 
 
-INSTRUCTIONS
+# INSTRUCTIONS
 
 CropandMeasureFRC.ijm
 
