@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Fiji/ImageJ macro exports images from multi-image-file formats such as .lif files to single .tifs with no other processing steps.
 //If you find this macro useful, please acknowledge Henrietta W. Bennett, ORCID: 0009-0008-8215-2548
 
