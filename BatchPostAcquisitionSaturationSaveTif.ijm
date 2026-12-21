@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Fiji/ImageJ macro loads, adjusts, and exports the adjusted images as .tifs 
 //Saturation in the exported .tifs occurs at specific image gray values in the original data.
 //If you find this macro useful, please acknowledge Henrietta W. Bennett, ORCID: 0009-0008-8215-2548
