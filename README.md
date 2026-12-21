@@ -1,6 +1,6 @@
 RESOLUTION BENCHMARKING PLATFORM TOOLS
 
-This repository contains Fiji/ImageJ macros that can be used to reproduce measurements and image processing steps as performed in A Resolution Benchmarking Platform for confocal and STED microscopy Article in preparation December 2026. 
+This repository contains Fiji/ImageJ macros that can be used to reproduce measurements and image processing steps as performed in <<A Resolution Benchmarking Platform for confocal and STED microscopy>>, Article in preparation December 2026. 
 
 If you find the contents useful, please acknowledge Henrietta W. Bennett, ORCID: 0009-0008-8215-2548 of the Advanced Optical Microscopy Facility (AOMF) RRID:SCR_027535 (UHN, Toronto).
 
