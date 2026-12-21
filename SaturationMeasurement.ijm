@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Fiji/ImageJ macro measures percent saturation for a single image.
 //This measurement is used as part of the Resolution Benchmarking Platform, 
 //Key figures: Figure 5g, Extended Data Fig 8. In preparation Dec 2026
