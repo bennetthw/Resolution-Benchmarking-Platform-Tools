@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Fiji/ImageJ macro performs an FRC measurement, calculates SNR, and the difference in image intensity between a pair of images
 //The SNR measurement process is graphically reported in the Resolution Benchmarking Paper Extended Data Fig 6a. In preparation Dec 2026
 //This macro calculates the signal to noise ratio for an FRC image pair
