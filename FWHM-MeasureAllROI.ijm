@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Fiji/ImageJ macro performs FWHM measurements for line profiles across an image by doing the following:
 //Saves all ROIs in the ROI manager as a zip file.
 //Uses these ROIs to make a line profile plot.
