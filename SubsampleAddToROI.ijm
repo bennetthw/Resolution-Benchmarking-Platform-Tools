@@ -1,3 +1,4 @@
+//Version 2026Dec20
 //This Macro adds ROIs to the ROI manager that will subsample an image in the following ways:
 //- a single 1024x1024 ROI in the centre
 //- 9 512x512 ROIs in the centre
