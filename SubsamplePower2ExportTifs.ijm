@@ -1,4 +1,4 @@
-
+//Version 2026Dec20
 //This Fiji/ImageJ Macro subsamples the centre of images 2048x2048px or larger into:
 //- a single 2048x2048px image,
 //- a single 1024px image, 
